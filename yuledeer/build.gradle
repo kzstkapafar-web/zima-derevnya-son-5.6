@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+version = '1.2.0'
+group = 'ru.yule.deer'
+base { archivesName = 'yuledeer' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+}
+neoForge {
+    version = project.neo_version
+    runs { client { client() } }
+    mods { yuledeer { sourceSet(sourceSets.main) } }
+}
+dependencies {
+    implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
