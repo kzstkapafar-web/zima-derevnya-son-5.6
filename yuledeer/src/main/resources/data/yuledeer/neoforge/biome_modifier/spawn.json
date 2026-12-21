@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#c:is_snowy",
+  "spawners": { "type": "yuledeer:yule_reindeer", "weight": 8, "minCount": 1, "maxCount": 2 }
+}
