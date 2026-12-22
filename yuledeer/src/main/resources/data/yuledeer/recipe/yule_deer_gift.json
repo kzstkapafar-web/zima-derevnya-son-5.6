@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": [" C ", "CGC", " C "], "key": {"C": {"item": "minecraft:cookie"}, "G": {"item": "yuledeer:yule_gift"}}, "result": {"id": "yuledeer:yule_deer_gift", "count": 1}}

@@ -1,0 +1,8 @@
+{
+ "entity.yuledeer.yule_reindeer": "Yule Reindeer",
+ "item.yuledeer.yule_gift": "Yule Gift",
+ "item.yuledeer.yule_reindeer_spawn_egg": "Yule Reindeer Spawn Egg",
+ "container.yuledeer.sack": "Gift Sack",
+ "item.yuledeer.yule_deer_gift": "Reindeer Gift",
+ "message.yuledeer.no_space": "Not enough room for a reindeer"
+}
